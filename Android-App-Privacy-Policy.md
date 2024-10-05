@@ -4,12 +4,18 @@ This privacy policy applies to the Talos Rowing app (hereby referred to as "Appl
 
 # What information does the Application obtain and how is it used?
 
+## Your location
 The Application uses precise location information while in use for the purpose
 of displaying real time rowing information to the user. The Application does
 not share the information with neither the Service Provider nor any third party.
+## Your heart rate
+The Application may display your sport activity heart rate data if the user configures such a monitor and
+connects it to the Application
+## Session recording
 The user may instruct the Application to save rowing session recordings to device
 storage and later replay those recordings on the device itself or share them with anyone
-at their will.
+at their will. Such session recordings will contain the GPS location at the time of recording
+and may also contain heart rate data if the user configured and connected such a monitoring device.
 
 # Does the Application collect precise real time location information of the device?
 
