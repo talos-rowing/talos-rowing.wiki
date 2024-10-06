@@ -60,3 +60,4 @@ By using the Application, you are consenting to the processing of your informati
 If you would like to report an issue regarding privacy while using the Application, or have questions about the practices, please use one of the following:
 1. [Report an issue](/talos-rowing/talos-rowing/issues/new) concerning privacy
 2. [Post a question](/talos-rowing/talos-rowing/discussions/new?category=q-a) on our discussion board
+3. [Send Us Email](mailto:talos.rowing@gmail.com)
